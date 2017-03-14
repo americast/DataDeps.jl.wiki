@@ -25,6 +25,7 @@ julia> DataDeps.list()
 Alternately, "DataDeps.list(`<dir>`)" may be used where `<dir>` is the directory where datasets are to be looked for.
 *    ### Segregate data from a dataset  
 > WORK IN PROGRESS  
+
 Separate data into unordered data and solution and store them in two arrays.
 ```julia
 julia> x,y = DataDeps.traindata("test")

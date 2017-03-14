@@ -26,8 +26,8 @@ Alternately, "DataDeps.list(`<dir>`)" may be used where `<dir>` is the directory
 *    ### Segregate data from a dataset  
 > WORK IN PROGRESS  
 
-Separate data into unordered data and solution and store them in two arrays.
+Separate data into input and output and store them in two arrays which may be used for training, validation or testing.
 ```julia
 julia> x,y = DataDeps.traindata("test")
 ```
-Alternately, "DataDeps.traindata(`<name>`,`<dir>`)" may be used where `<dir>` is the directory where datasets are to be looked for.
+Alternately, "DataDeps.traindata(`<name>`,`<type>`,`<dir>`)" may be used where `<type>` is the type of input data (by default "matrix") and `<dir>` is the directory where datasets are to be looked for.

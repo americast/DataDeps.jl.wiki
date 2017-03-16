@@ -13,6 +13,7 @@ The package was tested in presence of the following:
 ## Installation
 ```julia
 julia> Pkg.clone("https://github.com/americast/DataDeps.jl.git")
+julia> Pkg.build("DataDeps")
 ```
 ## Using the package
 ```julia

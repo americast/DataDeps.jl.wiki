@@ -44,7 +44,7 @@ First, the type of file needs to be specified. We call the function `setseries` 
 
 Example usage: 
 ```julia
-julia> x,y = DataDeps.setseries("data_batch_*.bin", "series", 1, 5)
+julia> DataDeps.setseries("data_batch_*.bin", "series", 1, 5)
 ```
 Next, the data segregated into input and output is taken in separate varialbles.
 ```julia
